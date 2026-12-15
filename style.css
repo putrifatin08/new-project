@@ -93,10 +93,92 @@ th{
 
 /* 6. FOOTER */
 
-footer{
-    background-color:#ce147a;
+footer
+ {
+ background-color: #e03a7c;
+ text-align: center;
     color:#b7759a
     padding: 15px;
     margin-top: 40px;
     
+}
+
+nav a.active {
+ background-color: #e22c93;
+}
+h3 {
+ color: #ab2359;
+ margin-top: 18px;
+ margin-bottom: 8px;
+}
+ul {
+ line-height: 1.8;
+ padding-left: 22px;
+}
+
+.ext-link {
+ color: #eb2574;
+ font-weight: bold;
+ text-decoration: none;
+}
+.ext-link:hover {
+ text-decoration: underline;
+}
+
+/* 8. FORM STYLING (CONTACT PAGE) */
+form {
+ margin-top: 15px;
+}
+label {
+display: block;
+ font-weight: bold;
+ margin-top: 14px;
+ margin-bottom: 6px;
+ color: #d7479d;
+}
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+    width: 100%;
+ padding: 10px 12px;
+ border: 1px solid #e16fcc;
+ border-radius: 5px;
+ font-family: Arial, sans-serif;
+ font-size: 15px;
+ box-sizing: border-box
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+ outline: none;
+ border-color: #9b3278;
+ box-shadow: 0 0 4px rgba(188, 43, 105, 0.4);
+}
+.btn-submit,
+.btn-reset {
+ margin-top: 18px;
+ padding: 10px 20px;
+ border: none;
+ border-radius: 5px;
+ font-size: 15px;
+ font-weight: bold;
+ cursor: pointer;
+}
+
+.btn-submit {
+ background-color: #ef2aa3;
+ color: #ffffff;
+ margin-right: 8px;
+}
+.btn-submit:hover {
+ background-color: #c4328f;
+}
+.btn-reset {
+ background-color: #d65290;
+ color: #ffffff;
+}
+.btn-reset:hover {
+ background-color: #cf369e;
 }
