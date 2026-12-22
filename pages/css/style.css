@@ -182,3 +182,26 @@ textarea:focus {
 .btn-reset:hover {
  background-color: #cf369e;
 }
+
+/* 9. JAVASCRIPT FEEDBACK MESSAGES */
+#formMessage {
+    margin-top: 20px;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.msg-success {
+    padding: 12px 15px;
+    border-radius: 5px;
+    background-color:#b7759a;
+    color:#c4328f;
+    border: 1px solid #22c55e;
+}
+
+.msg-error {
+    padding: 12px 15px;
+    border-radius: 5px;
+    background-color:#b7759a;
+    color:#ef2aa3;
+    border: 1px solid #ef2aa3;
+}
